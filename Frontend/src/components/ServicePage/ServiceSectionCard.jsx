@@ -84,8 +84,8 @@ const SERVICES = [
   {
     num: "07",
     iconType: "brand",
-    title: "Brand Identity",
-    path: "/brand-identity",
+    title: "Graphic Designing",
+    path: "/graphic-designing",
     desc: "Build a memorable brand with impactful logos, visual identity systems, and creative designs that inspire trust and recognition.",
   },
 ];
@@ -123,13 +123,13 @@ const CSS = `
   .ssc-num {
     position: absolute; top: 18px; right: 24px;
     font-size: 46px; font-weight: 800;
-    color: rgba(255,255,255,0.035);
+    color: rgba(255,255,255,0.12);
     line-height: 1; letter-spacing: -2px;
     user-select: none;
     transition: color .35s;
     font-family: inherit;
   }
-  .ssc-card:hover .ssc-num { color: rgba(255,107,30,0.07); }
+  .ssc-card:hover .ssc-num { color: rgba(255,107,30,0.22); }
 
   .ssc-dot {
     width: 7px; height: 7px; border-radius: 50%;
