@@ -214,9 +214,9 @@ const PortfolioPopup = ({ project, onClose }) => {
 
             {/* CTA Buttons */}
             <div className="ppop-btns">
-              {project.preview && (
+              {(project.liveUrl || project.preview) && (
                 <a
-                  href={project.preview}
+                  href={project.liveUrl || project.preview}
                   target="_blank"
                   rel="noreferrer noopener"
                   className="ppop-btn-live"
@@ -227,19 +227,6 @@ const PortfolioPopup = ({ project, onClose }) => {
                     aria-hidden="true"
                   />
                 </a>
-              )}
-              {project.caseStudy && (
-                <button
-                  type="button"
-                  className="ppop-btn-case"
-                  onClick={() => {
-                    onClose();
-                    navigate(project.caseStudy);
-                  }}
-                >
-                  Case Study
-                  <i className="fa-regular fa-file-lines" aria-hidden="true" />
-                </button>
               )}
             </div>
 

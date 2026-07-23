@@ -6,7 +6,7 @@ const projects = [
     type: "Shopify",
 
     img: "https://res.cloudinary.com/dpdn7kzll/image/upload/v1782976916/aureialondon_2_xfxech.png",
-    title: "Aureia London Shopify Store",
+    title: "Aureia London Store",
     category: "Luxury Fashion",
 
     description:
@@ -211,7 +211,7 @@ const projects = [
   {
     type: "Full Stack",
 
-    img: "https://i.ibb.co/TqPmZ89S/Whats-App-Image-2026-07-18-at-10-57-12-AM.jpg",
+    img: "https://res.cloudinary.com/dqqgpii8v/image/upload/v1784795632/Untitled_design_1_ztat8a.png",
 
     title: "Stage & Spotlight",
 
@@ -225,11 +225,9 @@ const projects = [
     caseStudy: "/portfolio",
 
     images: [
-      "https://i.ibb.co/TqPmZ89S/Whats-App-Image-2026-07-18-at-10-57-12-AM.jpg",
-      "https://YOUR-IMAGE-2.png",
-      "https://YOUR-IMAGE-3.png",
-      "https://YOUR-IMAGE-4.png",
-      "https://YOUR-IMAGE-5.png",
+      "https://res.cloudinary.com/dqqgpii8v/image/upload/v1784795644/6_tb5p12.png",
+      "https://res.cloudinary.com/dqqgpii8v/image/upload/v1784795645/7_qmywqm.png",
+      "https://res.cloudinary.com/dqqgpii8v/image/upload/v1784795644/8_xshibv.png",
     ],
 
     impact: {

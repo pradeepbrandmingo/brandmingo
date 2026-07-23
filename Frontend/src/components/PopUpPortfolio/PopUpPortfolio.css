@@ -400,7 +400,8 @@
 /* CTA Buttons */
 .ppop-btns {
   display: flex;
-  gap: 9px;
+  align-items: center;
+  gap: 12px;
   margin-bottom: 18px;
   flex-shrink: 0;
 }
@@ -409,40 +410,40 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 6px;
-  font-size: 11px;
+  gap: 8px;
+  font-size: 12px;
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.09em;
-  padding: 11px 18px;
-  border-radius: var(--ppop-radius-sm);
+  letter-spacing: 0.08em;
+  padding: 10px 22px;
+  border-radius: 30px;
   text-decoration: none;
-  flex: 1;
   font-family: var(--heading-font-family);
-  transition:
-    background var(--ppop-dur) var(--ppop-ease),
-    color var(--ppop-dur) var(--ppop-ease),
-    border-color var(--ppop-dur) var(--ppop-ease),
-    box-shadow var(--ppop-dur) var(--ppop-ease);
+  width: fit-content;
+  min-width: 160px;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
 }
 .ppop-btn-live {
-  background: var(--ppop-orange);
-  color: #fff;
-  border: 2px solid var(--ppop-orange);
+  background: linear-gradient(135deg, #ff6b1e 0%, #e85c0d 100%);
+  color: #ffffff;
+  border: none;
+  box-shadow: 0 4px 16px rgba(255, 107, 30, 0.35);
 }
 .ppop-btn-live:hover {
-  background: transparent;
-  color: var(--ppop-orange);
-  box-shadow: 0 0 22px var(--ppop-orange-glow);
+  background: linear-gradient(135deg, #ff7b33 0%, #f06110 100%);
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(255, 107, 30, 0.48);
 }
 .ppop-btn-case {
-  background: transparent;
+  background: rgba(255, 255, 255, 0.05);
   color: var(--ppop-text-1);
-  border: 2px solid var(--ppop-border-soft);
+  border: 1.5px solid var(--ppop-border-soft);
 }
 .ppop-btn-case:hover {
   border-color: var(--ppop-orange);
   color: var(--ppop-orange);
+  transform: translateY(-2px);
 }
 
 /* Divider */
@@ -743,8 +744,10 @@
   }
   .ppop-btn-live,
   .ppop-btn-case {
-    font-size: 10px;
-    padding: 9px 10px;
+    font-size: 11px;
+    padding: 10px 16px;
+    width: 100%;
+    min-width: unset;
   }
   .ppop-results {
     padding: 12px;
