@@ -20,7 +20,7 @@ import MarketingPricingSection from "../../servicespags/PerformanceMarketingComp
 
 // popup
 import { openEnquiryPopup } from "../../utils/popup";
-import Performancslider from "../../components/PortfolioSlider/performancslider";
+import Performancslider from "../../components/PortfolioSlider/Performancslider";
 
 const THEME = "#ff6b1e";
 

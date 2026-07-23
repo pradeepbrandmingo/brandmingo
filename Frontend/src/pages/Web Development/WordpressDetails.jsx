@@ -14,11 +14,11 @@ import WordpressCtaBanner from "../../servicespags/wordPressComponents/Wordpress
 import WordpressWhyChooseBm from "../../servicespags/wordPressComponents/WordpressWhyChooseBm";
 import WordpressEngagementModels from "../../servicespags/wordPressComponents/WordpressEngagementModels";
 import WordpressPricingSection from "../../servicespags/wordPressComponents/WordpressPricingSection";
-import WordpressPortfolioSlider from "../../components/PortfolioSlider/wordpressportfolio";
+import WordpressPortfolioSlider from "../../components/PortfolioSlider/Wordpressportfolio";
 
 // popup from
 import { openEnquiryPopup } from "../../utils/popup";
-import Wordpressportfolio from "../../components/PortfolioSlider/wordpressportfolio";
+import Wordpressportfolio from "../../components/PortfolioSlider/Wordpressportfolio";
 
 const THEME = "#ff6b1e";
 

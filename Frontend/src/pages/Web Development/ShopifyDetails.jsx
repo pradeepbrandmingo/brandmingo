@@ -16,7 +16,7 @@ import WhyChooseBMShopify from "../../servicespags/shopifyComponents/WhyChooseBM
 import EngagementModelsShopify from "../../servicespags/shopifyComponents/EngagementModelsShopify";
 import PricingSectionShopify from "../../servicespags/shopifyComponents/PricingSectionShopify";
 // import shopifyPortfolio from "../../components/PortfolioSlider/shopifyslider";
-import Shopifyslider from "../../components/PortfolioSlider/shopifyslider";
+import Shopifyslider from "../../components/PortfolioSlider/Shopifyslider";
 import { openEnquiryPopup } from "../../utils/popup";
 
 const THEME = "#ff6b1e";
