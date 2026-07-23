@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from "react";
+import "./BackToTop.css";
 
 const BackToTop = () => {
   const [visible, setVisible] = useState(false);
@@ -28,8 +29,17 @@ const BackToTop = () => {
       id="back-top"
       className={`back-to-top ${visible ? "show" : ""}`}
       onClick={scrollToTop}
+      aria-label="Back to Top"
     >
-      <i className="fa-solid fa-arrow-up"></i>
+      <i className="fa-solid fa-rocket rocket-icon"></i>
+      <div className="particles-container">
+        <span className="particle"></span>
+        <span className="particle"></span>
+        <span className="particle"></span>
+        <span className="particle"></span>
+        <span className="particle"></span>
+        <span className="particle"></span>
+      </div>
     </button>
   );
 };
