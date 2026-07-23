@@ -1,4 +1,5 @@
 import React, { useEffect, useRef, useState } from "react";
+import { Link } from "react-router-dom";
 import "./AboutHero.css";
 
 /* ── Right Decorative Panel ── */
@@ -67,12 +68,12 @@ const HeroDeco = ({ visible }) => (
         <circle cx="12" cy="12" r="10" />
         <polyline points="12,6 12,12 16,14" />
       </svg>
-      4+ Yrs Experience
+      3+ Yrs Experience
     </div>
 
     {/* Stats badge */}
     <div className="ah-stats-badge">
-      <strong className="ah-stats-number">4+</strong>
+      <strong className="ah-stats-number">3+</strong>
       <span className="ah-stats-label">
         Years of
         <br />
@@ -101,15 +102,6 @@ const AboutHero = () => {
     const timer = setTimeout(() => setVisible(true), 80);
     return () => clearTimeout(timer);
   }, []);
-
-  /* Smooth scroll to the Founders/Team section (id="team") on the same page */
-  const handleMeetTeam = (e) => {
-    e.preventDefault();
-    const teamSection = document.getElementById("team");
-    if (teamSection) {
-      teamSection.scrollIntoView({ behavior: "smooth", block: "start" });
-    }
-  };
 
   return (
     <section
@@ -156,10 +148,9 @@ const AboutHero = () => {
 
             {/* CTA */}
             <div className="ah-cta-row">
-              <a
-                href="#team"
+              <Link
+                to="/services"
                 className="ah-btn-primary"
-                onClick={handleMeetTeam}
               >
                 <svg
                   width="18"
@@ -172,13 +163,11 @@ const AboutHero = () => {
                   strokeLinejoin="round"
                   aria-hidden="true"
                 >
-                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
-                  <circle cx="9" cy="7" r="4" />
-                  <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
-                  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
                 </svg>
-                Meet Our Team
-              </a>
+                See What We Do
+              </Link>
             </div>
           </div>
 

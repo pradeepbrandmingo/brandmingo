@@ -18,7 +18,7 @@ import WhyChooseBMFbInstAds from "../../servicespags/FbInstAdsComponents/WhyChoo
 import FbInstAdsEngagementModels from "../../servicespags/FbInstAdsComponents/FbInstAdsEngagementModels";
 import FbInstAdsPricingSection from "../../servicespags/FbInstAdsComponents/FbInstAdsPricingSection";
 import { openEnquiryPopup } from "../../utils/popup";
-import Performancslider from "../../components/PortfolioSlider/Performancslider";
+import Performancslider from "../../components/PortfolioSlider/Performancslider/Performancslider";
 
 const THEME = "#ff6b1e";
 
@@ -854,6 +854,7 @@ const FbInstAds = () => {
         </div>
 
         <div className="portfolio-slider-section">
+          {/* <Performancslider /> */}
           <Performancslider />
         </div>
       </section>

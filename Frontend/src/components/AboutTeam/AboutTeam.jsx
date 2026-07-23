@@ -2,11 +2,11 @@ import React, { useEffect, useRef, useState } from "react";
 import "./AboutTeam.css";
 
 const TEAM_AVATARS = [
-  "https://randomuser.me/api/portraits/men/32.jpg",
-  "https://randomuser.me/api/portraits/women/44.jpg",
-  "https://randomuser.me/api/portraits/men/45.jpg",
-  "https://randomuser.me/api/portraits/women/68.jpg",
-  "https://randomuser.me/api/portraits/men/22.jpg",
+  "https://i.ibb.co/Y44VmNxB/3.jpg",
+  "https://i.ibb.co/HDPKrM3F/4.jpg",
+  "https://i.ibb.co/qLpWVMFY/5.jpg",
+  "https://i.ibb.co/SDyNMzZP/6.jpg",
+  "https://i.ibb.co/Y44VmNxB/3.jpg",
 ];
 
 const TEAM_IMAGE =
@@ -173,7 +173,7 @@ const AboutTeam = ({ openPopup }) => {
             </div>
 
             {/* Right — Button */}
-            <button className="at-cta-btn" onClick={openPopup}>
+            <button className="at-cta-btn" onClick={() => window.dispatchEvent(new Event("open-careers-popup"))}>
               Let's Talk
               <svg
                 width="16"
