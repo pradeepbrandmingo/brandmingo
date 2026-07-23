@@ -140,7 +140,7 @@ const projects = [
   {
     type: "Full Stack",
 
-    img: "https://i.ibb.co/sxw2Tpd/Whats-App-Image-2026-07-18-at-10-57-07-AM.jpg", // Thumbnail
+    img: "https://res.cloudinary.com/dqqgpii8v/image/upload/v1784792891/1_kaxfys.png", // Thumbnail
 
     title: "Leela CRM Platform",
 
@@ -154,8 +154,9 @@ const projects = [
     caseStudy: "/portfolio",
 
     images: [
-      "https://i.ibb.co/FkmG6ygs/Whats-App-Image-2026-07-18-at-10-57-10-AM.jpg",
-      "https://i.ibb.co/xqNqFRkb/Whats-App-Image-2026-07-18-at-10-57-08-AM-1.jpg",
+      "https://res.cloudinary.com/dqqgpii8v/image/upload/v1784792894/2_gkhupa.png",
+      "https://res.cloudinary.com/dqqgpii8v/image/upload/v1784792893/4_qfoc6u.png",
+      "https://res.cloudinary.com/dqqgpii8v/image/upload/v1784792894/3_a9shta.png",
     ],
 
     impact: {

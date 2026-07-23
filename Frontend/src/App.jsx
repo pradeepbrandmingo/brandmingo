@@ -39,6 +39,10 @@ const EnquiryPopup = lazy(
   () => import("./components/EnquiryPopup/EnquiryPopup"),
 );
 
+const CareersPopup = lazy(
+  () => import("./components/Careers/Careers"),
+);
+
 // ADMIN
 const AdminLayout = lazy(() => import("./admin/AdminLayout/AdminLayout"));
 
@@ -171,6 +175,7 @@ function App() {
   const [showLoader, setShowLoader] = useState(false);
 
   const [isPopupOpen, setIsPopupOpen] = useState(false);
+  const [isCareersOpen, setIsCareersOpen] = useState(false);
 
   const openPopup = () => {
     setIsPopupOpen(true);
@@ -178,6 +183,14 @@ function App() {
 
   const closePopup = () => {
     setIsPopupOpen(false);
+  };
+
+  const openCareers = () => {
+    setIsCareersOpen(true);
+  };
+
+  const closeCareers = () => {
+    setIsCareersOpen(false);
   };
 
   useEffect(() => {
@@ -212,12 +225,15 @@ function App() {
         isPopupOpen={isPopupOpen}
         openPopup={openPopup}
         closePopup={closePopup}
+        isCareersOpen={isCareersOpen}
+        openCareers={openCareers}
+        closeCareers={closeCareers}
       />
     </BrowserRouter>
   );
 }
 
-function AppContent({ showLoader, isPopupOpen, openPopup, closePopup }) {
+function AppContent({ showLoader, isPopupOpen, openPopup, closePopup, isCareersOpen, openCareers, closeCareers }) {
   const location = useLocation();
 
   useEffect(() => {
@@ -225,10 +241,16 @@ function AppContent({ showLoader, isPopupOpen, openPopup, closePopup }) {
       openPopup();
     };
 
+    const handleCareers = () => {
+      openCareers();
+    };
+
     window.addEventListener("open-enquiry-popup", handlePopup);
+    window.addEventListener("open-careers-popup", handleCareers);
 
     return () => {
       window.removeEventListener("open-enquiry-popup", handlePopup);
+      window.removeEventListener("open-careers-popup", handleCareers);
     };
   }, []);
 
@@ -400,6 +422,11 @@ function AppContent({ showLoader, isPopupOpen, openPopup, closePopup }) {
         {/* POPUP */}
         {!isAdminRoute && (
           <EnquiryPopup isOpen={isPopupOpen} onClose={closePopup} />
+        )}
+
+        {/* CAREERS POPUP */}
+        {!isAdminRoute && (
+          <CareersPopup isOpen={isCareersOpen} onClose={closeCareers} />
         )}
       </Suspense>
     </>
