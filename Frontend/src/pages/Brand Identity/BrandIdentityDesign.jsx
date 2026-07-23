@@ -855,9 +855,9 @@ const BrandIdentityDesign = () => {
           <RelatedServices />
         </div>
 
-        <div className="portfolio-slider-section">
+        {/* <div className="portfolio-slider-section">
           <LabelSlider />
-        </div>
+        </div> */}
       </section>
     </div>
   );

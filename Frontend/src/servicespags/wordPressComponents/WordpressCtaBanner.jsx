@@ -318,14 +318,14 @@ const WordpressCtaBanner = () => {
                 </a> */}
 
                 <Link to="/contact-us" className="cta-main-btn">
-                  Start Your Project  <i className="fas fa-arrow-right" />
+                  Start Your Project <i className="fas fa-arrow-right" />
                 </Link>
                 {/* <a href="#portfolio" className="cta-link">
                   View Our Work <i className="fas fa-arrow-right" />
                 </a> */}
 
                 <Link to="/portfolio" className="cta-link">
-                  Start Your Project  <i className="fas fa-arrow-right" />
+                  View Our Work <i className="fas fa-arrow-right" />
                 </Link>
               </div>
             </div>

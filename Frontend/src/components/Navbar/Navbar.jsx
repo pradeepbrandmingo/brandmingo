@@ -530,6 +530,12 @@ export default function Navbar({ openPopup }) {
                       </div>
                     </li>
 
+                    <li className={isActive("/portfolio")}>
+                      <Link to="/portfolio" onClick={closeMobileMenu}>
+                        Portfolio
+                      </Link>
+                    </li>
+
                     <li className={isActive("/blogs")}>
                       <Link to="/blogs" onClick={closeMobileMenu}>
                         Blogs
@@ -643,7 +649,12 @@ export default function Navbar({ openPopup }) {
                 )}
               </li>
 
-              <li>
+              <li className={isActive("/portfolio")}>
+                <Link to="/portfolio" onClick={closeMobileMenu}>
+                  Portfolio
+                </Link>
+              </li>
+              <li className={isActive("/blogs")}>
                 <Link to="/blogs" onClick={closeMobileMenu}>
                   Blogs
                 </Link>

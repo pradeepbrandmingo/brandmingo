@@ -2,18 +2,18 @@ import React, { useState } from "react";
 
 const serviceImages = {
   enterprise:
-    "https://i.ibb.co/b5fbj3wB/Chat-GPT-Image-Jul-16-2026-03-40-25-PM.png",
+    "https://res.cloudinary.com/dpdn7kzll/image/upload/v1784814665/Untitled_design_3_g04kyv.png",
   legacy:
-    "https://i.ibb.co/b5fbj3wB/Chat-GPT-Image-Jul-16-2026-03-40-25-PM.png",
-  pwa: "https://i.ibb.co/b5fbj3wB/Chat-GPT-Image-Jul-16-2026-03-40-25-PM.png",
-  api: "https://i.ibb.co/b5fbj3wB/Chat-GPT-Image-Jul-16-2026-03-40-25-PM.png",
+    "https://res.cloudinary.com/dpdn7kzll/image/upload/v1784814665/Untitled_design_3_g04kyv.png",
+  pwa: "https://res.cloudinary.com/dpdn7kzll/image/upload/v1784814665/Untitled_design_3_g04kyv.png",
+  api: "https://res.cloudinary.com/dpdn7kzll/image/upload/v1784814665/Untitled_design_3_g04kyv.png",
   ecommerce:
-    "https://i.ibb.co/b5fbj3wB/Chat-GPT-Image-Jul-16-2026-03-40-25-PM.png",
-  spa: "https://i.ibb.co/b5fbj3wB/Chat-GPT-Image-Jul-16-2026-03-40-25-PM.png",
+    "https://res.cloudinary.com/dpdn7kzll/image/upload/v1784814665/Untitled_design_3_g04kyv.png",
+  spa: "https://res.cloudinary.com/dpdn7kzll/image/upload/v1784814665/Untitled_design_3_g04kyv.png",
   migration:
-    "https://i.ibb.co/b5fbj3wB/Chat-GPT-Image-Jul-16-2026-03-40-25-PM.png",
+    "https://res.cloudinary.com/dpdn7kzll/image/upload/v1784814665/Untitled_design_3_g04kyv.png",
   payment:
-    "https://i.ibb.co/b5fbj3wB/Chat-GPT-Image-Jul-16-2026-03-40-25-PM.png",
+    "https://res.cloudinary.com/dpdn7kzll/image/upload/v1784814665/Untitled_design_3_g04kyv.png",
 };
 
 const servicesData = [
