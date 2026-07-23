@@ -213,7 +213,7 @@ const projects = [
 
     img: "https://res.cloudinary.com/dqqgpii8v/image/upload/v1784795632/Untitled_design_1_ztat8a.png",
 
-    title: "Stage & Spotlight",
+    title: "Consultancy Website",
 
     category: "Entertainment Platform",
 

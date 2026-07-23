@@ -20,7 +20,7 @@ const teamMembers = [
   {
     image: team2,
     name: "Tarun Anand",
-    role: "Co-Founder",
+    role: "CMO & FOUNDER",
     delay: "0.22s",
     bio: "Leads creative strategy and digital campaigns, combining branding, paid advertising, and design to deliver measurable business growth.",
     tags: ["Brand Strategy", "Performance Marketing", "Creative"],
@@ -78,7 +78,7 @@ const Founders = () => {
             Our Team
           </div>
           <h2 className="fnd-heading">
-            Meet the Experts 
+            Meet the Experts
             <span className="fnd-heading-accent">Behind Brandmingo</span>
           </h2>
           <span className="fnd-heading-line" />

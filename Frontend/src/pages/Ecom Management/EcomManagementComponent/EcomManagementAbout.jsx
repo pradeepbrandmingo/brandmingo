@@ -70,13 +70,6 @@ const STATS = [
     target: 98,
   },
   {
-    fa: "fa-solid fa-headset",
-    key: "h",
-    suffix: "/7",
-    label: "Store Support Available",
-    target: 24,
-  },
-  {
     fa: "fa-solid fa-chart-line",
     key: "e",
     suffix: "+",

@@ -13,7 +13,7 @@ import GoogleAdsExpertiseDetails from "../../servicespags/GoogleAdsComponents/Go
 import GoogleAdsProcessSection from "../../servicespags/GoogleAdsComponents/GoogleAdsProcessSection";
 import GoogleAdsModernDigital from "../../servicespags/GoogleAdsComponents/GoogleAdsModernDigital";
 import GoogleAdsCtaBanner from "../../servicespags/GoogleAdsComponents/GoogleAdsCtaBanner";
-import GoogleAdsPricingPlans from "../../servicespags/GoogleAdsComponents/GoogleAdsPricingPlans";
+// import GoogleAdsPricingPlans from "../../servicespags/GoogleAdsComponents/GoogleAdsPricingPlans";
 import WhyChooseGoogleAds from "../../servicespags/GoogleAdsComponents/WhyChooseGoogleAds";
 import GoogleAdsEngagementModels from "../../servicespags/GoogleAdsComponents/GoogleAdsEngagementModels";
 import GoogleAdsPricingSection from "../../servicespags/GoogleAdsComponents/GoogleAdsPricingSection";
@@ -773,9 +773,9 @@ const GoogleAds = () => {
                   </div>
 
                   {/* PricingPlans */}
-                  <div className="pricing-section">
+                  {/* <div className="pricing-section">
                     <GoogleAdsPricingPlans />
-                  </div>
+                  </div> */}
 
                   <div className="why-brandmingo-section">
                     <WhyChooseGoogleAds />

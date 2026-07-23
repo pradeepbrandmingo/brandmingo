@@ -7,7 +7,7 @@
 .bh-section {
   position: relative;
   min-height: 420px;
-  padding: 120px 0 90px;
+  padding: 145px 0 70px;
   background: var(--body-bg);
   overflow: hidden;
   isolation: isolate;
@@ -39,7 +39,8 @@
 }
 
 /* ── Eyebrow ── */
-.bh-eyebrow {
+.bh-eyebrow,
+.bh-badge {
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -62,12 +63,14 @@
     transform 0.6s ease 0.1s;
 }
 
-.bh-section--visible .bh-eyebrow {
+.bh-section--visible .bh-eyebrow,
+.bh-section--visible .bh-badge {
   opacity: 1;
   transform: translateX(0);
 }
 
-.bh-eyebrow-dot {
+.bh-eyebrow-dot,
+.bh-badge-dot {
   width: 6px;
   height: 6px;
   background: var(--theme-color1, #ff6b1e);
@@ -560,7 +563,7 @@
 
 @media (max-width: 1023.98px) {
   .bh-section {
-    padding: 100px 0 60px;
+    padding: 125px 0 50px;
   }
   .bh-inner {
     grid-template-columns: 1fr;
@@ -618,7 +621,7 @@
 
 @media (max-width: 767.98px) {
   .bh-section {
-    padding: 80px 0 52px;
+    padding: 110px 0 45px;
     min-height: auto;
   }
   .bh-container {
@@ -628,7 +631,7 @@
 
 @media (max-width: 575.98px) {
   .bh-section {
-    padding: 72px 0 44px;
+    padding: 100px 0 35px;
   }
   .bh-container {
     padding: 0 16px;

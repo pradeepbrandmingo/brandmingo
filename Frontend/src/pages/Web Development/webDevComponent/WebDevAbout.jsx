@@ -64,13 +64,6 @@ const STATS = [
     target: 98,
   },
   {
-    fa: "fa-solid fa-headset",
-    key: "h",
-    suffix: "/7",
-    label: "Support Available",
-    target: 24,
-  },
-  {
     fa: "fa-solid fa-award",
     key: "e",
     suffix: "+",

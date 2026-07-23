@@ -97,6 +97,23 @@ const BlogHero = () => {
     return () => clearTimeout(timer);
   }, []);
 
+  const handleScrollTo = (e, id) => {
+    e.preventDefault();
+    const target = document.getElementById(id);
+    if (target) {
+      const offset = 90;
+      const bodyRect = document.body.getBoundingClientRect().top;
+      const elementRect = target.getBoundingClientRect().top;
+      const elementPosition = elementRect - bodyRect;
+      const offsetPosition = elementPosition - offset;
+
+      window.scrollTo({
+        top: offsetPosition,
+        behavior: "smooth",
+      });
+    }
+  };
+
   return (
     <section
       className={`bh-section${visible ? " bh-section--visible" : ""}`}
@@ -113,10 +130,10 @@ const BlogHero = () => {
         <div className="bh-inner">
           {/* ══ LEFT — Content ══ */}
           <div className="bh-content">
-            {/* Eyebrow */}
+            {/* Eyebrow / Badge */}
             <div className="bh-eyebrow">
               <span className="bh-eyebrow-dot" />
-              Our Blog
+              Brandmingo Blog Hub
             </div>
 
             {/* Heading */}
@@ -152,7 +169,8 @@ const BlogHero = () => {
                 <span
                   className="bh-tag"
                   key={i}
-                  style={{ transitionDelay: `${0.55 + i * 0.08}s` }}
+                  style={{ transitionDelay: `${0.55 + i * 0.08}s`, cursor: "pointer" }}
+                  onClick={(e) => handleScrollTo(e, "blog-categories")}
                 >
                   {tag}
                 </span>
@@ -161,7 +179,11 @@ const BlogHero = () => {
 
             {/* CTA */}
             <div className="bh-cta-row">
-              <a href="/contact-us" className="bh-btn-primary">
+              <a 
+                href="#blog-list" 
+                className="bh-btn-primary"
+                onClick={(e) => handleScrollTo(e, "blog-list")}
+              >
                 <svg
                   width="18"
                   height="18"
@@ -180,10 +202,14 @@ const BlogHero = () => {
                     stroke="none"
                   />
                 </svg>
-                Start Reading
+                Explore Latest Blogs
               </a>
-              <a href="#blog-list" className="bh-btn-secondary">
-                Browse All Posts
+              <a 
+                href="#blog-categories" 
+                className="bh-btn-secondary"
+                onClick={(e) => handleScrollTo(e, "blog-categories")}
+              >
+                Explore Categories
                 <svg
                   width="16"
                   height="16"

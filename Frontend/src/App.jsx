@@ -68,6 +68,8 @@ const Blogs = lazy(() => import("./pages/Blogs/Blogs"));
 const Services = lazy(() => import("./pages/Services/Services"));
 
 const ContactUs = lazy(() => import("./pages/Contact/ContactUs"));
+const PrivacyPolicy = lazy(() => import("./pages/Policy/PrivacyPolicy"));
+const TermsOfUse = lazy(() => import("./pages/Policy/TermsOfUse"));
 
 const WebDevelopmentNew = lazy(
   () => import("./pages/Web Development/WebDevelopmentNew"),
@@ -328,6 +330,8 @@ function AppContent({ showLoader, isPopupOpen, openPopup, closePopup, isCareersO
           <Route path="/services" element={<Services />} />
 
           <Route path="/contact-us" element={<ContactUs />} />
+          <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+          <Route path="/terms-of-use" element={<TermsOfUse />} />
 
           <Route
             path="/web-development-new"

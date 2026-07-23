@@ -143,7 +143,13 @@ const FloatingContact = memo((props) => {
             key={item.id}
             href={item.href}
             target={item.id === "email" ? "_self" : "_blank"}
-            rel="noopener noreferrer"
+            rel={item.id === "email" ? undefined : "noopener noreferrer"}
+            onClick={(e) => {
+              if (item.id === "email") {
+                e.preventDefault();
+                window.location.href = "mailto:hello@brandmingo.com";
+              }
+            }}
             className="pfc-link"
             role="listitem"
             aria-label={item.label}

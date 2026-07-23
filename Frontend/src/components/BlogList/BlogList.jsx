@@ -362,7 +362,7 @@ const Sidebar = ({
       )}
 
       {/* ── Categories (from backend) ── */}
-      <div className="bl-widget">
+      <div className="bl-widget" id="blog-categories">
         <h3 className="bl-widget-title">
           <span className="bl-widget-bar" />
           Categories

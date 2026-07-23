@@ -607,7 +607,9 @@ const BlogDetails = () => {
                   <div className="bd-author-info">
                     <span className="bd-author-label">Written by</span>
                     <span className="bd-author-name">
-                      {blog.author || "Brandmingo Team"}
+                      {!blog.author || /marque/i.test(blog.author)
+                        ? "Brandmingo Team"
+                        : blog.author}
                     </span>
                   </div>
                 </div>

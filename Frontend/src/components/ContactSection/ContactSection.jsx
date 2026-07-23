@@ -69,11 +69,9 @@ const ContactSection = () => {
                     </div>
 
                     <p>
-                      <a href="mailto:example@gmail.com" className="d-block">
-                        example@gmail.com
+                      <a href="mailto:hello@brandmingo.com" className="d-block">
+                        hello@brandmingo.com
                       </a>
-
-                      <a href="mailto:info8797@gmail.com">info8797@gmail.com</a>
                     </p>
                   </div>
                 </div>
